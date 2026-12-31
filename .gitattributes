@@ -1,0 +1,3 @@
+# Keep tables byte for byte as Cheat Engine saved them.
+*.CT -text
+*.ct -text

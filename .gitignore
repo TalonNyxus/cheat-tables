@@ -1,0 +1,5 @@
+# Backups and personal files never belong here.
+*.before-update-*
+saves/
+dumps/
+*SaveData
