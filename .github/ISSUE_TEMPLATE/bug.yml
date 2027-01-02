@@ -1,0 +1,30 @@
+name: Bug report
+description: A cheat does not work or breaks the game
+labels: [bug]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options: ["Dragon Ball: Sparking! ZERO", "Fallout 4"]
+    validations: { required: true }
+  - type: input
+    id: cheat
+    attributes:
+      label: Cheat name
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Game version or build
+      description: Check Signatures or the message on ticking ENABLE CHEATS shows it.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations: { required: true }
+  - type: textarea
+    id: report
+    attributes:
+      label: Self-Check report
+      description: Run "Self-Check and Diagnostics" and paste. Remove anything personal first.

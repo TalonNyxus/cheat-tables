@@ -1,0 +1,15 @@
+name: Cheat request
+description: Ask for a new cheat (single-player and offline only)
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options: ["Dragon Ball: Sparking! ZERO", "Fallout 4"]
+    validations: { required: true }
+  - type: textarea
+    id: cheat
+    attributes:
+      label: What should the cheat do?
+    validations: { required: true }

@@ -1,3 +1,16 @@
+<div align="center">
+
+<img src="../../assets/dragon-ball-sparking-zero.png" alt="Dragon Ball: Sparking! ZERO cheat table by TalonNyxus" width="800">
+
+![Version](https://img.shields.io/badge/table-v1.0.0-7C4DFF?style=flat-square)
+![Game build](https://img.shields.io/badge/game%20build-6B1BE75F--09602000-3B2E5A?style=flat-square)
+![Cheat Engine](https://img.shields.io/badge/Cheat%20Engine-7.7-6E4AA6?style=flat-square)
+[![View on Steam](https://img.shields.io/badge/View%20on-Steam-1B2838?style=flat-square&logo=steam&logoColor=white)](https://store.steampowered.com/app/1790600/)
+
+**[Download the table](SparkingZERO-Win64-Shipping.CT?raw=true)** &nbsp;·&nbsp; [Changelog](CHANGELOG.md) &nbsp;·&nbsp; [All tables](../../README.md)
+
+</div>
+
 # Dragon Ball: Sparking! ZERO Cheat Table
 
 A Cheat Engine table by **TalonNyxus** for the Steam version of *Dragon Ball: Sparking! ZERO*: health and Ki, automatic counters, Ultra Instinct for any fighter, damage, speed, teleport and progression cheats.
@@ -27,7 +40,8 @@ A Cheat Engine table by **TalonNyxus** for the Steam version of *Dragon Ball: Sp
 
 **Status:** *Tested* means confirmed in game.
 
-### Player
+<details>
+<summary><b>Player</b></summary>
 
 #### Health, Ki and gauges
 
@@ -55,7 +69,10 @@ A Cheat Engine table by **TalonNyxus** for the Steam version of *Dragon Ball: Sp
 |---|---|---|
 | Save and Teleport | Numpad `1`, `2` and `3` save and return to a spot. You can also type new X, Y and Z values. | Tested |
 
-### Combat
+</details>
+
+<details>
+<summary><b>Combat</b></summary>
 
 #### Damage and defense
 
@@ -119,7 +136,10 @@ No button press needed.
 | Enemy Can't Counter | The enemy cannot counter or dodge your hits, but can still guard. | Tested |
 | AI Speed Multiplier | Changes the enemy's speed. Below `1` is slow motion. | Tested |
 
-### Match and camera
+</details>
+
+<details>
+<summary><b>Match and camera</b></summary>
 
 #### Match rules
 
@@ -136,7 +156,10 @@ No button press needed.
 |---|---|---|
 | Camera FOV | Widens or narrows the view. `1.25` shows more around you, `1` is normal. The angle stops at 150°. | Tested |
 
-### Progression and shop
+</details>
+
+<details>
+<summary><b>Progression and shop</b></summary>
 
 #### Progression and currency
 
@@ -156,7 +179,10 @@ Reopen the shop after ticking or unticking. What you buy is saved, so back up fi
 |---|---|---|
 | Free Shop Items | Items cost 0 Zeni. Unticking puts the prices back. | Tested |
 
-### Unlockables
+</details>
+
+<details>
+<summary><b>Unlockables</b></summary>
 
 #### Use locked content
 
@@ -182,13 +208,18 @@ Back up your save first.
 | Always Summon Shenron | Summons the Earth, Namek and Super dragons without collecting the balls. Wishes and their rewards are saved, so back up first. | Tested |
 | Unlock All (PERMANENT, main menu only) | Marks locked characters, stages, music, outfits and items as unlocked in your save. **Cannot be undone**: back up your SaveGame folder first. Anything the shop sells for Zeni is included; paid-only DLC and hidden content stay locked. | Tested |
 
-### Debug and pointers
+</details>
+
+<details>
+<summary><b>Debug and pointers</b></summary>
 
 #### Base addresses
 
 | Cheat | Effect | Status |
 |---|---|---|
 | Base Pointer (Save Data) | Shows where your save data sits in memory, with its unlock lists, for your own digging. Changes nothing unless you edit a value. | Tested |
+
+</details>
 
 ## Table tools
 
